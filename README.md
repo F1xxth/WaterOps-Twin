@@ -5,7 +5,7 @@ A browser-based wastewater treatment plant visualization and educational process
 
 以 CAD 设计衍生的厂区几何为基础，将工艺路线、设备、监测点、模拟读数、报警与事件演绎关联到同一三维模型。无需数据库、实厂接口、API Key 或外部音视频服务。默认金照，另有清晨、日间和蓝调四套光景。
 
-**代码仓库**：[F1xxth/WaterOps-Twin](https://github.com/F1xxth/WaterOps-Twin) · **预计公开演示 / planned live demo**：[GitHub Pages（待上线 / not yet verified live）](https://f1xxth.github.io/WaterOps-Twin/)
+**代码仓库**：[F1xxth/WaterOps-Twin](https://github.com/F1xxth/WaterOps-Twin) · **在线演示 / live demo**：[GitHub Pages（已上线）](https://f1xxth.github.io/WaterOps-Twin/)
 
 ## 体验
 
@@ -71,9 +71,9 @@ npm run test:events
 
 ## 可选：GitHub Pages 静态托管
 
-仓库含**手动触发**的 `.github/workflows/pages.yml` 准备方案。默认不会在推送时上线。若维护者决定运行公开演示：在仓库 Settings → Pages 中将发布来源设为 GitHub Actions，再手动执行 “Deploy static demo (manual)” 工作流。Vite 采用相对 base，适合仓库非根路径或自定义路径，运行时从同一站点加载资源。
+仓库含**手动触发**的 `.github/workflows/pages.yml` 准备方案。默认不会在推送时上线。后续部署更新：在仓库 Settings → Pages 中将发布来源设为 GitHub Actions，再手动执行 “Deploy static demo (manual)” 工作流。Vite 采用相对 base，适合仓库非根路径或自定义路径，运行时从同一站点加载资源。
 
-公开静态网站本身无需登录或 VPN，也不包含后端依赖；不同地区网络对托管域名的可达性、资源加载速度不能保证。不能访问时可使用本地版本。**预计 Pages 地址**为 https://f1xxth.github.io/WaterOps-Twin/ ，需完成手动部署并实测后才能确认上线；本准备版本不宣称已经在线。参考：[Vite 静态部署](https://vite.dev/guide/static-deploy.html)、[GitHub Pages 自定义工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
+公开静态网站本身无需登录或 VPN，也不包含后端依赖；不同地区网络对托管域名的可达性、资源加载速度不能保证。不能访问时可使用本地版本。**在线演示**已于 2026-12-29 部署至 https://f1xxth.github.io/WaterOps-Twin/ ，已完成首页、三维模型与曝气故障交互的公网浏览器复验。参考：[Vite 静态部署](https://vite.dev/guide/static-deploy.html)、[GitHub Pages 自定义工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)。
 
 ## English overview
 
