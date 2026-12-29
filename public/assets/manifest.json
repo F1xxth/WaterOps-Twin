@@ -1,0 +1,897 @@
+{
+  "version": 1,
+  "title": "WaterOps Twin · 水境",
+  "units": "m",
+  "axis": "Y-up",
+  "parts": [
+    {
+      "id": "site",
+      "url": "site.glb",
+      "kind": "site",
+      "defaultVisible": true,
+      "bytes": 13006728,
+      "triangles": 349039,
+      "vertices": 283564,
+      "exactDuplicateFacesRemoved": 112,
+      "nodes": 67,
+      "primitives": 75,
+      "sourceObjects": 1809,
+      "bounds": {
+        "min": [
+          -1.40214,
+          -6.7,
+          -146.0724
+        ],
+        "max": [
+          210.71483,
+          15.0,
+          30.0
+        ]
+      },
+      "textures": 5,
+      "materials": 61,
+      "name": "厂区与构筑物",
+      "label": "厂区与构筑物"
+    },
+    {
+      "id": "equipment",
+      "url": "equipment.glb",
+      "kind": "equipment",
+      "defaultVisible": true,
+      "bytes": 7616472,
+      "triangles": 171980,
+      "vertices": 238397,
+      "exactDuplicateFacesRemoved": 0,
+      "nodes": 38,
+      "primitives": 38,
+      "sourceObjects": 1237,
+      "bounds": {
+        "min": [
+          2.835,
+          -3.23,
+          -141.28999
+        ],
+        "max": [
+          197.1255,
+          5.26096,
+          -3.21
+        ]
+      },
+      "textures": 1,
+      "materials": 38,
+      "name": "机械设备与仪表站",
+      "label": "机械设备与仪表站"
+    },
+    {
+      "id": "water",
+      "url": "water.glb",
+      "kind": "water",
+      "defaultVisible": true,
+      "bytes": 458556,
+      "triangles": 13102,
+      "vertices": 15612,
+      "exactDuplicateFacesRemoved": 0,
+      "nodes": 5,
+      "primitives": 5,
+      "sourceObjects": 47,
+      "bounds": {
+        "min": [
+          17.3,
+          -3.15,
+          -130.0
+        ],
+        "max": [
+          195.5,
+          2.85,
+          -14.3
+        ]
+      },
+      "textures": 0,
+      "materials": 5,
+      "name": "厂内工艺水体",
+      "label": "厂内工艺水体"
+    },
+    {
+      "id": "landscape",
+      "url": "landscape.glb",
+      "kind": "landscape",
+      "defaultVisible": true,
+      "bytes": 8526588,
+      "triangles": 53412,
+      "vertices": 30364,
+      "exactDuplicateFacesRemoved": 0,
+      "nodes": 137,
+      "primitives": 144,
+      "sourceObjects": 453,
+      "bounds": {
+        "min": [
+          -2887.39136,
+          -135.3,
+          -2600.0
+        ],
+        "max": [
+          3441.32153,
+          194.7,
+          2700.0
+        ]
+      },
+      "textures": 5,
+      "materials": 42,
+      "name": "水墨河谷与远山",
+      "label": "水墨河谷与远山"
+    }
+  ],
+  "bounds": {
+    "min": [
+      -2887.39136,
+      -135.3,
+      -2600.0
+    ],
+    "max": [
+      3441.32153,
+      194.7,
+      2700.0
+    ]
+  },
+  "siteBounds": {
+    "min": [
+      0,
+      -5.5,
+      -145
+    ],
+    "max": [
+      210,
+      15.0,
+      0
+    ]
+  },
+  "cameras": {
+    "hero": {
+      "id": "hero",
+      "name": "全厂 · 东南",
+      "sourceCamera": "S1N_Hero_SE",
+      "position": [
+        226.0,
+        112.0,
+        239.0
+      ],
+      "target": [
+        105.0,
+        6.5,
+        -72.5
+      ],
+      "fov": 31.5257,
+      "sourceType": "PERSP",
+      "projectionNote": "Perspective web inspection frame; source XY lens shift is not used."
+    },
+    "reverse": {
+      "id": "reverse",
+      "name": "全厂 · 西北",
+      "sourceCamera": "S1N_Alternate_NW",
+      "position": [
+        -135.0,
+        110.0,
+        -335.0
+      ],
+      "target": [
+        105.0,
+        6.5,
+        -72.5
+      ],
+      "fov": 32.2082,
+      "sourceType": "PERSP",
+      "projectionNote": "Perspective web inspection frame; source XY lens shift is not used."
+    },
+    "detail": {
+      "id": "detail",
+      "name": "氧化沟与二沉池",
+      "sourceCamera": "P0_Clarifier_And_Oxidation",
+      "position": [
+        207.0,
+        32.0,
+        -55.0
+      ],
+      "target": [
+        157.0,
+        1.8,
+        -103.0
+      ],
+      "fov": 24.8267,
+      "sourceType": "PERSP",
+      "projectionNote": "Perspective web inspection frame; source XY lens shift is not used."
+    },
+    "gallery": {
+      "id": "gallery",
+      "name": "检修管廊",
+      "sourceCamera": "JING_Cross",
+      "position": [
+        126.45,
+        1.84,
+        -49.2
+      ],
+      "target": [
+        103.0,
+        2.65,
+        -56.0
+      ],
+      "fov": 39.7607,
+      "sourceType": "PERSP",
+      "projectionNote": "Perspective web inspection frame; source XY lens shift is not used."
+    },
+    "river": {
+      "id": "river",
+      "name": "水墨河湾",
+      "sourceCamera": "S1Q_Riverbank_Detail",
+      "position": [
+        308.0,
+        18.0,
+        47.0
+      ],
+      "target": [
+        233.0,
+        6.3,
+        -100.0
+      ],
+      "fov": 25.3608,
+      "sourceType": "PERSP",
+      "projectionNote": "Perspective web inspection frame; source XY lens shift is not used."
+    },
+    "wide": {
+      "id": "wide",
+      "name": "原作 · 日间全景",
+      "sourceCamera": "JING_Wide",
+      "position": [
+        246.0,
+        108.0,
+        88.0
+      ],
+      "target": [
+        107.63414,
+        3.5,
+        -64.87965
+      ],
+      "fov": 35.1154,
+      "sourceType": "PERSP",
+      "projectionNote": "Perspective web inspection frame; source XY lens shift is not used."
+    }
+  },
+  "camera": {
+    "id": "hero",
+    "name": "全厂 · 东南",
+    "sourceCamera": "S1N_Hero_SE",
+    "position": [
+      226.0,
+      112.0,
+      239.0
+    ],
+    "target": [
+      105.0,
+      6.5,
+      -72.5
+    ],
+    "fov": 31.5257,
+    "sourceType": "PERSP",
+    "projectionNote": "Perspective web inspection frame; source XY lens shift is not used."
+  },
+  "looks": [
+    {
+      "id": "dawn",
+      "name": "清晨",
+      "sky": "#79afcd",
+      "horizon": "#fff9df",
+      "fog": "#fff9df",
+      "sunColor": "#ffc797",
+      "sunDirection": [
+        -0.65888,
+        0.15532,
+        -0.73604
+      ],
+      "sunIntensity": 2.09,
+      "ambientColor": "#bfddf6",
+      "ambientIntensity": 1.27,
+      "exposure": 1.133,
+      "sourceSunEnergy": 3.6,
+      "sourceExposureEv": 0.18,
+      "mountainAtlas": "look-atlases/dawn-mountain.png",
+      "fogAtlas": "look-atlases/dawn-fog.png",
+      "spriteAtlas": "look-atlases/dawn-sprites.png",
+      "horizonDisplay": "#d9d1ca",
+      "skyDisplay": "#90b1c3",
+      "sourceSHA256": "61ac7fdc8b332d697db7c7d36d2319b503d4dac23cc7c91bfbc216fd182049e3",
+      "sourceView": "AgX",
+      "sourceContrast": "AgX - Medium High Contrast",
+      "sourceExposure": 0.18000000715255737,
+      "mountainBytes": 3952766,
+      "fogBytes": 190356,
+      "spriteBytes": 1757627
+    },
+    {
+      "id": "day",
+      "name": "日间",
+      "sky": "#50a4cd",
+      "horizon": "#fffeef",
+      "fog": "#fffeef",
+      "sunColor": "#fff1d8",
+      "sunDirection": [
+        0.39738,
+        0.7578,
+        0.51752
+      ],
+      "sunIntensity": 2.78,
+      "ambientColor": "#b8ddff",
+      "ambientIntensity": 1.39,
+      "exposure": 0.946,
+      "sourceSunEnergy": 4.8,
+      "sourceExposureEv": -0.08,
+      "mountainAtlas": "look-atlases/day-mountain.png",
+      "fogAtlas": "look-atlases/day-fog.png",
+      "spriteAtlas": "look-atlases/day-sprites.png",
+      "horizonDisplay": "#cdcdc8",
+      "skyDisplay": "#5fa0bc",
+      "sourceSHA256": "d99950fb8a7799fd3951dcdafbdfe956750d1efd82d844120b719b373a7009b2",
+      "sourceView": "AgX",
+      "sourceContrast": "AgX - Medium High Contrast",
+      "sourceExposure": -0.07999999821186066,
+      "mountainBytes": 4143765,
+      "fogBytes": 190980,
+      "spriteBytes": 1763788
+    },
+    {
+      "id": "gold",
+      "name": "金照",
+      "sky": "#5b6ea2",
+      "horizon": "#ffc87d",
+      "fog": "#ffc87d",
+      "sunColor": "#ffa55a",
+      "sunDirection": [
+        -0.80631,
+        0.14741,
+        0.57283
+      ],
+      "sunIntensity": 3.6,
+      "ambientColor": "#bfc0f0",
+      "ambientIntensity": 0.89,
+      "exposure": 1.141,
+      "sourceSunEnergy": 6.2,
+      "sourceExposureEv": 0.19,
+      "mountainAtlas": "look-atlases/gold-mountain.png",
+      "fogAtlas": "look-atlases/gold-fog.png",
+      "spriteAtlas": "look-atlases/gold-sprites.png",
+      "horizonDisplay": "#ecbb9f",
+      "skyDisplay": "#5e7bac",
+      "sourceSHA256": "d8fa441cb3e454c1588af438480b45e71f283c18efbcab40e83096ae61e24105",
+      "sourceView": "AgX",
+      "sourceContrast": "AgX - Medium High Contrast",
+      "sourceExposure": 0.1899999976158142,
+      "mountainBytes": 4197147,
+      "fogBytes": 200672,
+      "spriteBytes": 1659268
+    },
+    {
+      "id": "night",
+      "name": "蓝调",
+      "sky": "#182f59",
+      "horizon": "#7683ac",
+      "fog": "#7683ac",
+      "sunColor": "#a2ceff",
+      "sunDirection": [
+        -0.54664,
+        0.2877,
+        -0.78639
+      ],
+      "sunIntensity": 0.46,
+      "ambientColor": "#6999d7",
+      "ambientIntensity": 0.71,
+      "exposure": 1.301,
+      "sourceSunEnergy": 0.8,
+      "sourceExposureEv": 0.38,
+      "mountainAtlas": "look-atlases/night-mountain.png",
+      "fogAtlas": "look-atlases/night-fog.png",
+      "spriteAtlas": "look-atlases/night-sprites.png",
+      "horizonDisplay": "#8a99b8",
+      "skyDisplay": "#012e5d",
+      "sourceSHA256": "172518b8b56ba7503c1e72233f66de5511fbd8f940dc34a61e73121c2d09d4f9",
+      "sourceView": "AgX",
+      "sourceContrast": "AgX - Medium High Contrast",
+      "sourceExposure": 0.3799999952316284,
+      "mountainBytes": 4079170,
+      "fogBytes": 215493,
+      "spriteBytes": 1389387
+    }
+  ],
+  "labels": [
+    {
+      "id": "01",
+      "assetId": "01",
+      "name": "格栅提升",
+      "label": "格栅提升",
+      "kind": "structure",
+      "position": [
+        23.0,
+        0.0,
+        -101.0
+      ],
+      "dimensions": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "02",
+      "assetId": "02",
+      "name": "曝气沉砂",
+      "label": "曝气沉砂",
+      "kind": "structure",
+      "position": [
+        21.0,
+        0.0,
+        -115.0
+      ],
+      "dimensions": [
+        8,
+        6
+      ]
+    },
+    {
+      "id": "03A",
+      "assetId": "03A",
+      "name": "调节池",
+      "label": "调节池",
+      "kind": "structure",
+      "position": [
+        41.0,
+        0.0,
+        -99.5
+      ],
+      "dimensions": [
+        16,
+        13
+      ]
+    },
+    {
+      "id": "03B",
+      "assetId": "03B",
+      "name": "调节池",
+      "label": "调节池",
+      "kind": "structure",
+      "position": [
+        41.0,
+        0.0,
+        -117.5
+      ],
+      "dimensions": [
+        16,
+        13
+      ]
+    },
+    {
+      "id": "04A",
+      "assetId": "04A",
+      "name": "前置缺氧池",
+      "label": "前置缺氧池",
+      "kind": "structure",
+      "position": [
+        65.5,
+        0.0,
+        -97.0
+      ],
+      "dimensions": [
+        21,
+        17.0
+      ]
+    },
+    {
+      "id": "04B",
+      "assetId": "04B",
+      "name": "前置缺氧池",
+      "label": "前置缺氧池",
+      "kind": "structure",
+      "position": [
+        65.5,
+        0.0,
+        -117.0
+      ],
+      "dimensions": [
+        21,
+        17.0
+      ]
+    },
+    {
+      "id": "05A",
+      "assetId": "05A",
+      "name": "氧化沟",
+      "label": "氧化沟",
+      "kind": "structure",
+      "position": [
+        115.5,
+        0.0,
+        -99.0
+      ],
+      "dimensions": [
+        71,
+        16
+      ]
+    },
+    {
+      "id": "05B",
+      "assetId": "05B",
+      "name": "氧化沟",
+      "label": "氧化沟",
+      "kind": "structure",
+      "position": [
+        115.5,
+        0.0,
+        -122.0
+      ],
+      "dimensions": [
+        71,
+        16
+      ]
+    },
+    {
+      "id": "06A",
+      "assetId": "06A",
+      "name": "二沉池",
+      "label": "二沉池",
+      "kind": "structure",
+      "position": [
+        169.0,
+        0.0,
+        -101.0
+      ],
+      "dimensions": [
+        26.6,
+        26.6
+      ]
+    },
+    {
+      "id": "06B",
+      "assetId": "06B",
+      "name": "二沉池",
+      "label": "二沉池",
+      "kind": "structure",
+      "position": [
+        169.0,
+        0.0,
+        -72.0
+      ],
+      "dimensions": [
+        26.6,
+        26.6
+      ]
+    },
+    {
+      "id": "07",
+      "assetId": "07",
+      "name": "快速混合及絮凝",
+      "label": "快速混合及絮凝",
+      "kind": "structure",
+      "position": [
+        156.5,
+        0.0,
+        -46.5
+      ],
+      "dimensions": [
+        9,
+        13
+      ]
+    },
+    {
+      "id": "08A",
+      "assetId": "08A",
+      "name": "斜管沉淀池",
+      "label": "斜管沉淀池",
+      "kind": "structure",
+      "position": [
+        172.5,
+        0.0,
+        -49.5
+      ],
+      "dimensions": [
+        13,
+        15
+      ]
+    },
+    {
+      "id": "08B",
+      "assetId": "08B",
+      "name": "斜管沉淀池",
+      "label": "斜管沉淀池",
+      "kind": "structure",
+      "position": [
+        189.5,
+        0.0,
+        -49.5
+      ],
+      "dimensions": [
+        13,
+        15
+      ]
+    },
+    {
+      "id": "09",
+      "assetId": "09",
+      "name": "四格石英砂滤池",
+      "label": "四格石英砂滤池",
+      "kind": "structure",
+      "position": [
+        179.5,
+        0.0,
+        -29.0
+      ],
+      "dimensions": [
+        25,
+        8
+      ]
+    },
+    {
+      "id": "10",
+      "assetId": "10",
+      "name": "紫外消毒及计量渠",
+      "label": "紫外消毒及计量渠",
+      "kind": "structure",
+      "position": [
+        150.0,
+        0.0,
+        -20.5
+      ],
+      "dimensions": [
+        20,
+        7
+      ]
+    },
+    {
+      "id": "11",
+      "assetId": "11",
+      "name": "污泥脱水机房",
+      "label": "污泥脱水机房",
+      "kind": "structure",
+      "position": [
+        33.5,
+        0.0,
+        -29.0
+      ],
+      "dimensions": [
+        25,
+        16
+      ]
+    },
+    {
+      "id": "12",
+      "assetId": "12",
+      "name": "贮泥两格",
+      "label": "贮泥两格",
+      "kind": "structure",
+      "position": [
+        56.0,
+        0.0,
+        -27.0
+      ],
+      "dimensions": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "13",
+      "assetId": "13",
+      "name": "生物除臭与预处理",
+      "label": "生物除臭与预处理",
+      "kind": "structure",
+      "position": [
+        27.5,
+        0.0,
+        -46.0
+      ],
+      "dimensions": [
+        25,
+        12
+      ]
+    },
+    {
+      "id": "14",
+      "assetId": "14",
+      "name": "鼓风配电",
+      "label": "鼓风配电",
+      "kind": "structure",
+      "position": [
+        95.5,
+        0.0,
+        -71.0
+      ],
+      "dimensions": [
+        25,
+        12
+      ]
+    },
+    {
+      "id": "15",
+      "assetId": "15",
+      "name": "铁盐与药剂投加设施",
+      "label": "铁盐与药剂投加设施",
+      "kind": "structure",
+      "position": [
+        118.5,
+        0.0,
+        -29.0
+      ],
+      "dimensions": [
+        15,
+        10
+      ]
+    },
+    {
+      "id": "16",
+      "assetId": "16",
+      "name": "管理化验",
+      "label": "管理化验",
+      "kind": "structure",
+      "position": [
+        88.0,
+        0.0,
+        -27.0
+      ],
+      "dimensions": [
+        24,
+        14
+      ]
+    },
+    {
+      "id": "17",
+      "assetId": "17",
+      "name": "回流泵站",
+      "label": "回流泵站",
+      "kind": "structure",
+      "position": [
+        131.0,
+        0.0,
+        -73.0
+      ],
+      "dimensions": [
+        12,
+        8
+      ]
+    },
+    {
+      "id": "18",
+      "assetId": "18",
+      "name": "清洗水池",
+      "label": "清洗水池",
+      "kind": "structure",
+      "position": [
+        169.0,
+        0.0,
+        -18.5
+      ],
+      "dimensions": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "19",
+      "assetId": "19",
+      "name": "反洗回收池",
+      "label": "反洗回收池",
+      "kind": "structure",
+      "position": [
+        183.0,
+        0.0,
+        -18.5
+      ],
+      "dimensions": [
+        12,
+        9
+      ]
+    },
+    {
+      "id": "20A",
+      "assetId": "20A",
+      "name": "污泥浓缩池",
+      "label": "污泥浓缩池",
+      "kind": "structure",
+      "position": [
+        52.25,
+        0.0,
+        -43.0
+      ],
+      "dimensions": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "20B",
+      "assetId": "20B",
+      "name": "污泥浓缩池",
+      "label": "污泥浓缩池",
+      "kind": "structure",
+      "position": [
+        61.75,
+        0.0,
+        -43.0
+      ],
+      "dimensions": [
+        7,
+        7
+      ]
+    },
+    {
+      "id": "21",
+      "assetId": "21",
+      "name": "返水调蓄池",
+      "label": "返水调蓄池",
+      "kind": "structure",
+      "position": [
+        56.0,
+        0.0,
+        -57.0
+      ],
+      "dimensions": [
+        12,
+        10
+      ]
+    },
+    {
+      "id": "22",
+      "assetId": "22",
+      "name": "调节泵组",
+      "label": "调节泵组",
+      "kind": "structure",
+      "position": [
+        37.0,
+        0.0,
+        -87.0
+      ],
+      "dimensions": [
+        8,
+        6
+      ]
+    },
+    {
+      "id": "23",
+      "assetId": "23",
+      "name": "回用处理与储水",
+      "label": "回用处理与储水",
+      "kind": "structure",
+      "position": [
+        144.5,
+        0.0,
+        -30.5
+      ],
+      "dimensions": [
+        9,
+        7
+      ]
+    }
+  ],
+  "sensorsUrl": "sensors.json",
+  "equipmentUrl": "equipment-registry.json",
+  "source": {
+    "filename": "WaterOps_Day.blend",
+    "sha256": "d99950fb8a7799fd3951dcdafbdfe956750d1efd82d844120b719b373a7009b2",
+    "edition": "水境 · 日间；四种光照共用几何",
+    "originalStaticOnly": true,
+    "mountainColorSource": "Actual four Jing material node graphs, original sRGB decoding and AgX display conversion",
+    "lookAtlasContract": "look-atlases/look-atlas-contract.json"
+  },
+  "stats": {
+    "sourceVisibleRenderables": 3586,
+    "siteStructures": 29,
+    "sourceDeviceAnchors": 110,
+    "sensorAnchors": 49,
+    "artworkSprites": 314,
+    "mountainCards": 72,
+    "triangles": 587533,
+    "bytes": 29608344,
+    "primitives": 262,
+    "excluded": {
+      "omitted_camera_shader_reflection_or_shadow_tris": 1308
+    }
+  },
+  "notes": [
+    "Exterior presentation only, base geometry shared across four independent lighting studies. Hidden backup acquisitions, cutaway scenes and drawing archives excluded.",
+    "Mountain colors evaluated from the exact source UV node networks and source AgX per look; front-end does not repeat tone mapping or world fog on mountain atlas, mist/sprites use source mood tints with representative world-noise/distance approximations. Ground/PBR remains approximate.",
+    "Window glass is lightweight opaque tinted PBR. Submerged/indoor equipment from independent source scenes is not loaded."
+  ]
+}

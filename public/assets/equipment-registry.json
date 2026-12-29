@@ -1,0 +1,1328 @@
+{
+  "version": 1,
+  "units": "m",
+  "axis": "Y-up",
+  "devices": [
+    {
+      "id": "A11_FR",
+      "sourceNode": "IND_DEVICE_A11_FR",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        24.0,
+        0.24,
+        -23.0
+      ]
+    },
+    {
+      "id": "A11_FRPumpA",
+      "sourceNode": "IND_DEVICE_A11_FRPumpA",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        23.5175,
+        -3.5,
+        -22.7725
+      ]
+    },
+    {
+      "id": "A11_FRPumpB",
+      "sourceNode": "IND_DEVICE_A11_FRPumpB",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        24.425,
+        -3.5,
+        -22.7725
+      ]
+    },
+    {
+      "id": "A11_CT01A",
+      "sourceNode": "IND_DEVICE_CT01A",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        36.0,
+        3.2,
+        -31.25
+      ]
+    },
+    {
+      "id": "A11_CT01B",
+      "sourceNode": "IND_DEVICE_CT01B",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        36.0,
+        3.2,
+        -26.05
+      ]
+    },
+    {
+      "id": "A11_FPA",
+      "sourceNode": "IND_DEVICE_FEED_PUMP_A",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        32.505,
+        0.29,
+        -31.25
+      ]
+    },
+    {
+      "id": "A11_FPB",
+      "sourceNode": "IND_DEVICE_FEED_PUMP_B",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        32.505,
+        0.29,
+        -26.05
+      ]
+    },
+    {
+      "id": "A11_FP01A",
+      "sourceNode": "IND_DEVICE_FP01A",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        26.9625,
+        1.425,
+        -31.25
+      ]
+    },
+    {
+      "id": "A11_FP01B",
+      "sourceNode": "IND_DEVICE_FP01B",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        26.9625,
+        1.425,
+        -26.05
+      ]
+    },
+    {
+      "id": "A22_P02A",
+      "sourceNode": "IND_DEVICE_P02A",
+      "assetId": "22",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        34.5,
+        1.03,
+        -87.0
+      ]
+    },
+    {
+      "id": "A22_P02B",
+      "sourceNode": "IND_DEVICE_P02B",
+      "assetId": "22",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        37.0,
+        1.03,
+        -87.0
+      ]
+    },
+    {
+      "id": "A22_P02C",
+      "sourceNode": "IND_DEVICE_P02C",
+      "assetId": "22",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        39.5,
+        1.03,
+        -87.0
+      ]
+    },
+    {
+      "id": "A11_CakeBin1",
+      "sourceNode": "IND_DEVICE_SLUDGE_BOX_01",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        41.6,
+        0.46,
+        -22.7
+      ]
+    },
+    {
+      "id": "A11_CakeBin2",
+      "sourceNode": "IND_DEVICE_SLUDGE_BOX_02",
+      "assetId": "11",
+      "kind": "interior",
+      "visibleAnchorInMain": false,
+      "position": [
+        41.6,
+        0.46,
+        -29.7
+      ]
+    },
+    {
+      "id": "04A_Hatch1",
+      "sourceNode": "P0_DEVICE_04A_Hatch1",
+      "assetId": "04A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        58.6,
+        3.1,
+        -97.0
+      ]
+    },
+    {
+      "id": "04A_Hatch2",
+      "sourceNode": "P0_DEVICE_04A_Hatch2",
+      "assetId": "04A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        72.6,
+        3.1,
+        -97.0
+      ]
+    },
+    {
+      "id": "04B_Hatch1",
+      "sourceNode": "P0_DEVICE_04B_Hatch1",
+      "assetId": "04B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        58.6,
+        3.1,
+        -118.0
+      ]
+    },
+    {
+      "id": "04B_Hatch2",
+      "sourceNode": "P0_DEVICE_04B_Hatch2",
+      "assetId": "04B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        72.6,
+        3.1,
+        -118.0
+      ]
+    },
+    {
+      "id": "05A_DIFFUSER_GROUP",
+      "sourceNode": "P0_DEVICE_05A_DIFFUSER_GROUP",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        115.5,
+        -2.54,
+        -99.0
+      ]
+    },
+    {
+      "id": "05A_MaintenanceBridge",
+      "sourceNode": "P0_DEVICE_05A_MaintenanceBridge",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        115.6,
+        2.988,
+        -99.0
+      ]
+    },
+    {
+      "id": "05B_DIFFUSER_GROUP",
+      "sourceNode": "P0_DEVICE_05B_DIFFUSER_GROUP",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        115.5,
+        -2.54,
+        -122.0
+      ]
+    },
+    {
+      "id": "05B_MaintenanceBridge",
+      "sourceNode": "P0_DEVICE_05B_MaintenanceBridge",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        115.6,
+        2.988,
+        -122.0
+      ]
+    },
+    {
+      "id": "08A_Launder_1",
+      "sourceNode": "P0_DEVICE_08A_Launder_1",
+      "assetId": "08A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        172.5,
+        1.2,
+        -46.4
+      ]
+    },
+    {
+      "id": "08A_Launder_2",
+      "sourceNode": "P0_DEVICE_08A_Launder_2",
+      "assetId": "08A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        172.5,
+        1.2,
+        -52.4
+      ]
+    },
+    {
+      "id": "08B_Launder_1",
+      "sourceNode": "P0_DEVICE_08B_Launder_1",
+      "assetId": "08B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        189.5,
+        1.2,
+        -46.4
+      ]
+    },
+    {
+      "id": "08B_Launder_2",
+      "sourceNode": "P0_DEVICE_08B_Launder_2",
+      "assetId": "08B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        189.5,
+        1.2,
+        -52.4
+      ]
+    },
+    {
+      "id": "AIT-pHA",
+      "sourceNode": "P0_DEVICE_AIT-pHA",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        111.5,
+        3.72,
+        -107.25
+      ]
+    },
+    {
+      "id": "AIT-pHB",
+      "sourceNode": "P0_DEVICE_AIT-pHB",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        111.5,
+        3.72,
+        -130.25
+      ]
+    },
+    {
+      "id": "AIT-R1",
+      "sourceNode": "P0_DEVICE_AIT-R1",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        171.14999,
+        2.22,
+        -25.34
+      ]
+    },
+    {
+      "id": "AIT-R2",
+      "sourceNode": "P0_DEVICE_AIT-R2",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        176.39999,
+        2.22,
+        -25.34
+      ]
+    },
+    {
+      "id": "AIT-R3",
+      "sourceNode": "P0_DEVICE_AIT-R3",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        181.64999,
+        2.22,
+        -25.34
+      ]
+    },
+    {
+      "id": "AIT-R4",
+      "sourceNode": "P0_DEVICE_AIT-R4",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        186.89999,
+        2.22,
+        -25.34
+      ]
+    },
+    {
+      "id": "CL01A",
+      "sourceNode": "P0_DEVICE_CL01A",
+      "assetId": "06A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        169.0,
+        3.06,
+        -101.0
+      ]
+    },
+    {
+      "id": "CL01A_ScraperArms",
+      "sourceNode": "P0_DEVICE_CL01A_ScraperArms",
+      "assetId": "06A",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        169.0,
+        -1.12,
+        -101.0
+      ]
+    },
+    {
+      "id": "CL01B",
+      "sourceNode": "P0_DEVICE_CL01B",
+      "assetId": "06B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        169.0,
+        3.06,
+        -72.0
+      ]
+    },
+    {
+      "id": "CL01B_ScraperArms",
+      "sourceNode": "P0_DEVICE_CL01B_ScraperArms",
+      "assetId": "06B",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        169.0,
+        -1.12,
+        -72.0
+      ]
+    },
+    {
+      "id": "D01",
+      "sourceNode": "P0_DEVICE_D01",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        157.625,
+        0.13,
+        -20.45
+      ]
+    },
+    {
+      "id": "D02",
+      "sourceNode": "P0_DEVICE_D02",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        157.625,
+        0.13,
+        -18.95
+      ]
+    },
+    {
+      "id": "DO01A",
+      "sourceNode": "P0_DEVICE_DO01A",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        102.0,
+        3.72,
+        -90.75
+      ]
+    },
+    {
+      "id": "DO01B",
+      "sourceNode": "P0_DEVICE_DO01B",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        130.0,
+        3.72,
+        -107.25
+      ]
+    },
+    {
+      "id": "DO01C",
+      "sourceNode": "P0_DEVICE_DO01C",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        102.0,
+        3.72,
+        -113.75
+      ]
+    },
+    {
+      "id": "DO01D",
+      "sourceNode": "P0_DEVICE_DO01D",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        130.0,
+        3.72,
+        -130.25
+      ]
+    },
+    {
+      "id": "DPIT-F01A",
+      "sourceNode": "P0_DEVICE_DPIT-F01A",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        171.14999,
+        2.22,
+        -25.65
+      ]
+    },
+    {
+      "id": "DPIT-F01B",
+      "sourceNode": "P0_DEVICE_DPIT-F01B",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        176.39999,
+        2.22,
+        -25.65
+      ]
+    },
+    {
+      "id": "DPIT-F01C",
+      "sourceNode": "P0_DEVICE_DPIT-F01C",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        181.64999,
+        2.22,
+        -25.65
+      ]
+    },
+    {
+      "id": "DPIT-F01D",
+      "sourceNode": "P0_DEVICE_DPIT-F01D",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        186.89999,
+        2.22,
+        -25.65
+      ]
+    },
+    {
+      "id": "F1",
+      "sourceNode": "P0_DEVICE_F1",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        170.5,
+        1.6,
+        -29.0
+      ]
+    },
+    {
+      "id": "F1_Media",
+      "sourceNode": "P0_DEVICE_F1_Media",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        170.5,
+        -0.25,
+        -29.0
+      ]
+    },
+    {
+      "id": "F2",
+      "sourceNode": "P0_DEVICE_F2",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        175.75,
+        1.6,
+        -29.0
+      ]
+    },
+    {
+      "id": "F2_Media",
+      "sourceNode": "P0_DEVICE_F2_Media",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        175.75,
+        -0.25,
+        -29.0
+      ]
+    },
+    {
+      "id": "F3",
+      "sourceNode": "P0_DEVICE_F3",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        181.0,
+        1.6,
+        -29.0
+      ]
+    },
+    {
+      "id": "F3_Media",
+      "sourceNode": "P0_DEVICE_F3_Media",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        181.0,
+        -0.25,
+        -29.0
+      ]
+    },
+    {
+      "id": "F4",
+      "sourceNode": "P0_DEVICE_F4",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        186.25,
+        1.6,
+        -29.0
+      ]
+    },
+    {
+      "id": "F4_Media",
+      "sourceNode": "P0_DEVICE_F4_Media",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        186.25,
+        -0.25,
+        -29.0
+      ]
+    },
+    {
+      "id": "FL01A",
+      "sourceNode": "P0_DEVICE_FL01A",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        155.2,
+        2.09,
+        -44.0
+      ]
+    },
+    {
+      "id": "FL01A_Submerged",
+      "sourceNode": "P0_DEVICE_FL01A_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        155.2,
+        -2.0,
+        -44.0
+      ]
+    },
+    {
+      "id": "FL01B",
+      "sourceNode": "P0_DEVICE_FL01B",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        155.2,
+        2.09,
+        -48.7
+      ]
+    },
+    {
+      "id": "FL01B_Submerged",
+      "sourceNode": "P0_DEVICE_FL01B_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        155.2,
+        -2.0,
+        -48.7
+      ]
+    },
+    {
+      "id": "FL02A",
+      "sourceNode": "P0_DEVICE_FL02A",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        157.39999,
+        2.09,
+        -44.0
+      ]
+    },
+    {
+      "id": "FL02A_Submerged",
+      "sourceNode": "P0_DEVICE_FL02A_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        157.39999,
+        -2.0,
+        -44.0
+      ]
+    },
+    {
+      "id": "FL02B",
+      "sourceNode": "P0_DEVICE_FL02B",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        157.39999,
+        2.09,
+        -48.7
+      ]
+    },
+    {
+      "id": "FL02B_Submerged",
+      "sourceNode": "P0_DEVICE_FL02B_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        157.39999,
+        -2.0,
+        -48.7
+      ]
+    },
+    {
+      "id": "FL03A",
+      "sourceNode": "P0_DEVICE_FL03A",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        159.60001,
+        2.09,
+        -44.0
+      ]
+    },
+    {
+      "id": "FL03A_Submerged",
+      "sourceNode": "P0_DEVICE_FL03A_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        159.60001,
+        -2.0,
+        -44.0
+      ]
+    },
+    {
+      "id": "FL03B",
+      "sourceNode": "P0_DEVICE_FL03B",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        159.60001,
+        2.09,
+        -48.7
+      ]
+    },
+    {
+      "id": "FL03B_Submerged",
+      "sourceNode": "P0_DEVICE_FL03B_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        159.60001,
+        -2.0,
+        -48.7
+      ]
+    },
+    {
+      "id": "FM01A",
+      "sourceNode": "P0_DEVICE_FM01A",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        153.125,
+        2.12,
+        -44.0
+      ]
+    },
+    {
+      "id": "FM01A_Submerged",
+      "sourceNode": "P0_DEVICE_FM01A_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        153.125,
+        1.03,
+        -44.0
+      ]
+    },
+    {
+      "id": "FM01B",
+      "sourceNode": "P0_DEVICE_FM01B",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        153.125,
+        2.12,
+        -48.7
+      ]
+    },
+    {
+      "id": "FM01B_Submerged",
+      "sourceNode": "P0_DEVICE_FM01B_Submerged",
+      "assetId": "07",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        153.125,
+        1.03,
+        -48.7
+      ]
+    },
+    {
+      "id": "FV-R1",
+      "sourceNode": "P0_DEVICE_FV-R1",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        170.5,
+        1.77,
+        -25.48
+      ]
+    },
+    {
+      "id": "FV-R2",
+      "sourceNode": "P0_DEVICE_FV-R2",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        175.75,
+        1.77,
+        -25.48
+      ]
+    },
+    {
+      "id": "FV-R3",
+      "sourceNode": "P0_DEVICE_FV-R3",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        181.0,
+        1.77,
+        -25.48
+      ]
+    },
+    {
+      "id": "FV-R4",
+      "sourceNode": "P0_DEVICE_FV-R4",
+      "assetId": "09",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        186.25,
+        1.77,
+        -25.48
+      ]
+    },
+    {
+      "id": "MLSS01A",
+      "sourceNode": "P0_DEVICE_MLSS01A",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        121.85,
+        3.72,
+        -90.75
+      ]
+    },
+    {
+      "id": "MLSS01B",
+      "sourceNode": "P0_DEVICE_MLSS01B",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        121.85,
+        3.72,
+        -113.75
+      ]
+    },
+    {
+      "id": "PR01A",
+      "sourceNode": "P0_DEVICE_PR01A",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        102.85,
+        -1.0,
+        -95.225
+      ]
+    },
+    {
+      "id": "PR01B",
+      "sourceNode": "P0_DEVICE_PR01B",
+      "assetId": "05A",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        128.7,
+        -1.0,
+        -105.225
+      ]
+    },
+    {
+      "id": "PR01C",
+      "sourceNode": "P0_DEVICE_PR01C",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        102.85,
+        -1.0,
+        -118.225
+      ]
+    },
+    {
+      "id": "PR01D",
+      "sourceNode": "P0_DEVICE_PR01D",
+      "assetId": "05B",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        128.7,
+        -1.0,
+        -128.22501
+      ]
+    },
+    {
+      "id": "TS01A",
+      "sourceNode": "P0_DEVICE_TS01A",
+      "assetId": "08A",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        172.5,
+        -0.05,
+        -49.5
+      ]
+    },
+    {
+      "id": "TS01B",
+      "sourceNode": "P0_DEVICE_TS01B",
+      "assetId": "08B",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        189.5,
+        -0.05,
+        -49.5
+      ]
+    },
+    {
+      "id": "UV1_Gate_150.2",
+      "sourceNode": "P0_DEVICE_UV1_Gate_150.2",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        150.2,
+        0.0,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_Gate_156.8",
+      "sourceNode": "P0_DEVICE_UV1_Gate_156.8",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        156.8,
+        0.0,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD1",
+      "sourceNode": "P0_DEVICE_UV1_MOD1",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        151.875,
+        0.05,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD1_LAMPS",
+      "sourceNode": "P0_DEVICE_UV1_MOD1_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        151.875,
+        -1.1,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD2",
+      "sourceNode": "P0_DEVICE_UV1_MOD2",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        152.515,
+        0.05,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD2_LAMPS",
+      "sourceNode": "P0_DEVICE_UV1_MOD2_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        152.515,
+        -1.1,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD3",
+      "sourceNode": "P0_DEVICE_UV1_MOD3",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        153.155,
+        0.05,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD3_LAMPS",
+      "sourceNode": "P0_DEVICE_UV1_MOD3_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        153.155,
+        -1.1,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD4",
+      "sourceNode": "P0_DEVICE_UV1_MOD4",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        153.795,
+        0.05,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD4_LAMPS",
+      "sourceNode": "P0_DEVICE_UV1_MOD4_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        153.795,
+        -1.1,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD5",
+      "sourceNode": "P0_DEVICE_UV1_MOD5",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        154.435,
+        0.05,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD5_LAMPS",
+      "sourceNode": "P0_DEVICE_UV1_MOD5_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        154.435,
+        -1.1,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD6",
+      "sourceNode": "P0_DEVICE_UV1_MOD6",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        155.075,
+        0.05,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV1_MOD6_LAMPS",
+      "sourceNode": "P0_DEVICE_UV1_MOD6_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        155.075,
+        -1.1,
+        -18.6
+      ]
+    },
+    {
+      "id": "UV2_Gate_150.2",
+      "sourceNode": "P0_DEVICE_UV2_Gate_150.2",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        150.2,
+        0.0,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_Gate_156.8",
+      "sourceNode": "P0_DEVICE_UV2_Gate_156.8",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        156.8,
+        0.0,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD1",
+      "sourceNode": "P0_DEVICE_UV2_MOD1",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        151.875,
+        0.05,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD1_LAMPS",
+      "sourceNode": "P0_DEVICE_UV2_MOD1_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        151.875,
+        -1.1,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD2",
+      "sourceNode": "P0_DEVICE_UV2_MOD2",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        152.515,
+        0.05,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD2_LAMPS",
+      "sourceNode": "P0_DEVICE_UV2_MOD2_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        152.515,
+        -1.1,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD3",
+      "sourceNode": "P0_DEVICE_UV2_MOD3",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        153.155,
+        0.05,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD3_LAMPS",
+      "sourceNode": "P0_DEVICE_UV2_MOD3_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        153.155,
+        -1.1,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD4",
+      "sourceNode": "P0_DEVICE_UV2_MOD4",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        153.795,
+        0.05,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD4_LAMPS",
+      "sourceNode": "P0_DEVICE_UV2_MOD4_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        153.795,
+        -1.1,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD5",
+      "sourceNode": "P0_DEVICE_UV2_MOD5",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        154.435,
+        0.05,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD5_LAMPS",
+      "sourceNode": "P0_DEVICE_UV2_MOD5_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        154.435,
+        -1.1,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD6",
+      "sourceNode": "P0_DEVICE_UV2_MOD6",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": true,
+      "position": [
+        155.075,
+        0.05,
+        -20.1
+      ]
+    },
+    {
+      "id": "UV2_MOD6_LAMPS",
+      "sourceNode": "P0_DEVICE_UV2_MOD6_LAMPS",
+      "assetId": "10",
+      "kind": "exterior",
+      "visibleAnchorInMain": false,
+      "position": [
+        155.075,
+        -1.1,
+        -20.1
+      ]
+    }
+  ],
+  "notes": "这些是模型身份锚点，不等同于网页默认能看到的设备。剖面、浸没及室内对象不因有识别点而恢复显示。"
+}

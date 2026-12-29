@@ -1,0 +1,33 @@
+{
+  "name": "waterops-field-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4177",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4177",
+    "test:browser": "node tests/point-regression.mjs",
+    "test": "node --test tests/simulation.test.mjs tests/process-state.test.mjs",
+    "test:events": "node tests/process-visual-preview.mjs"
+  },
+  "dependencies": {
+    "glisse": "1.0.2",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.182.0",
+    "playwright-core": "1.57.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.1"
+  },
+  "author": "F1xxth",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "project": "OpenShanshui (Open山水) / Ink, Then Mountains",
+  "author": "Flowith (2026)",
+  "source": "https://github.com/flowith-ai/OpenShanshui",
+  "commit": "a468ff02c67ef5e705d9072b2dd2dfb31346e6f4",
+  "license": "MIT; see unmodified LICENSE and NOTICE.",
+  "sourceWeb": {
+    "path": "examples/web/index.html",
+    "sha256": "246daab84379be0ca46c644621ac1ac18d16a9662a5004397bdbb66902e1e3c8",
+    "derivative": "src/cinema/openShanshui.ts",
+    "parts": [
+      "B2T / PAL and uniforms",
+      "NOISE / VERT / peakFrag / skyMat / seaMat shader sources",
+      "filmCamera quaternion SLERP and lens",
+      "setWorld rise and mist fading",
+      "billboard yaw math"
+    ]
+  },
+  "excerpt": {
+    "sourceSeconds": [
+      0,
+      5.416666666666667
+    ],
+    "fps": 24,
+    "cameraKeys": 623,
+    "allPeakRecords": 570,
+    "earlyPeaks": 454,
+    "paintings": 16,
+    "details": [
+      "Exact source layout file, unmodified original ink L2 PNGs. For used camera keys 1–131, all original style fronts remain -400; the first advancing key is frame 132 (5.4583s). Freeze only once mist has become opaque.",
+      "Unused night sampler set to neutral 1px texture because the nighttime branch has zero weight. Shared geometry; underwater occluded cards and peaks not risen in excerpt are culled. Full early world remains at original distances, sizes, timing and orientation.",
+      "Original horizontal camera sensor fit adapted to responsive host viewport; source camera 0–130/24 seconds played once, white cloud transition 4.78–6.64s to real WaterOps scene.",
+      "No upstream assets fetched at runtime; texture and layout load from local project assets. No soundtrack, brand logo, moon/night art, clips, end card, original website overlays or external CDN."
+    ]
+  },
+  "files": [
+    {
+      "local": "layout.json",
+      "upstream": "layout/ink-then-mountains.json",
+      "bytes": 474367,
+      "sha256": "b64a6daca34a9f55aedfab13a6b65a73dd2113cbb23fd33fcb1842be718126b5"
+    },
+    {
+      "local": "LICENSE",
+      "upstream": "LICENSE",
+      "bytes": 1064,
+      "sha256": "4a650b2701cb983dc167c7cde8bdef54945e9e34292cac5ed2c933409648f13a"
+    },
+    {
+      "local": "NOTICE",
+      "upstream": "NOTICE",
+      "bytes": 1001,
+      "sha256": "62b5efab4ec2ba9f6ae6031a4ebb6125e6b4436880bb52f9e942bc9d20e9f0b9"
+    },
+    {
+      "local": "peaks/s1p0_ink_L2.png",
+      "upstream": "peaks/s1p0_ink_L2.png",
+      "bytes": 198332,
+      "sha256": "5b40b686a3d6163f19c3022dc0cfb5dc5a273c3f20f58767b79ad9cb27d36f82",
+      "gitBlobSha1": "b692d1406e20cdda8014b7e20dd4b48e5173c367"
+    },
+    {
+      "local": "peaks/s1p1_ink_L2.png",
+      "upstream": "peaks/s1p1_ink_L2.png",
+      "bytes": 158478,
+      "sha256": "0863744b83b7f3a18019bf7b754ffb9f116a3a52b0f7abfc4e9ddb0bce672129",
+      "gitBlobSha1": "f00d7b34dafc9b55671188ac0a1af8cd3120ed40"
+    },
+    {
+      "local": "peaks/s1p2_ink_L2.png",
+      "upstream": "peaks/s1p2_ink_L2.png",
+      "bytes": 91684,
+      "sha256": "ccd03a187ac1780c52cdfb091b237422b8bc29e154fba3e9c28a0650f8569fe7",
+      "gitBlobSha1": "518a997a4dafb3c749453bb845edcf606de0118b"
+    },
+    {
+      "local": "peaks/s1p3_ink_L2.png",
+      "upstream": "peaks/s1p3_ink_L2.png",
+      "bytes": 87980,
+      "sha256": "1a63be42fec0f23598c496e473781d92080e9bfb34ba93f9f95b4b79c0fc7b08",
+      "gitBlobSha1": "b8fb2ba343fa47b046fe67f4afbc470daa46649d"
+    },
+    {
+      "local": "peaks/s1p4_ink_L2.png",
+      "upstream": "peaks/s1p4_ink_L2.png",
+      "bytes": 197956,
+      "sha256": "ac673b337cc448e9677691cce70f42b0cda9b49d7a1c42203388206530581ccc",
+      "gitBlobSha1": "54d3642cac7596410a4ceaea3f396be261847940"
+    },
+    {
+      "local": "peaks/s1p5_ink_L2.png",
+      "upstream": "peaks/s1p5_ink_L2.png",
+      "bytes": 134437,
+      "sha256": "d74f0efaf7cba373c1080ef2da612a3aeb190374f42b54746b4325c0f887aa9f",
+      "gitBlobSha1": "ad430fb06c758f60b236a1c586748c922ae9dfd6"
+    },
+    {
+      "local": "peaks/s1p6_ink_L2.png",
+      "upstream": "peaks/s1p6_ink_L2.png",
+      "bytes": 122263,
+      "sha256": "1d565a8f4b981fb0bc09bd8217f469733739f0438a7b638acb27b97f3e5e14ba",
+      "gitBlobSha1": "2e2388cdfaafb03b2a80f8d1c18068a007473ba9"
+    },
+    {
+      "local": "peaks/s1p7_ink_L2.png",
+      "upstream": "peaks/s1p7_ink_L2.png",
+      "bytes": 128627,
+      "sha256": "23e0318c622ad92ac7d5cecd365ab001a771676df47d5fb62065c650ea2ab697",
+      "gitBlobSha1": "5643be0f832dbc68dfe6277ada3393b53ec268bf"
+    },
+    {
+      "local": "peaks/s2p0_ink_L2.png",
+      "upstream": "peaks/s2p0_ink_L2.png",
+      "bytes": 90891,
+      "sha256": "92c4baece40508b6ae1f4c1b44fc5940f7c17b9467bc4fae1b52e6859ba76d95",
+      "gitBlobSha1": "1ae60b1491db2470378a784c12ee5cfd1c0d8f20"
+    },
+    {
+      "local": "peaks/s2p1_ink_L2.png",
+      "upstream": "peaks/s2p1_ink_L2.png",
+      "bytes": 136378,
+      "sha256": "a2d9ffe2aea69fb6724784972bcab066b019f82e3cc98a87e1c318c1e81d7eae",
+      "gitBlobSha1": "6c52ff4dde94fd453d6e680c27e56ca6beebb7f1"
+    },
+    {
+      "local": "peaks/s2p2_ink_L2.png",
+      "upstream": "peaks/s2p2_ink_L2.png",
+      "bytes": 110575,
+      "sha256": "f5f7e04c0e8d6d179e1215775b930f0ae45fc55309534d37935d96b03e8386f3",
+      "gitBlobSha1": "84d9318a35c0ddedea12619a978817d419af6d1f"
+    },
+    {
+      "local": "peaks/s2p3_ink_L2.png",
+      "upstream": "peaks/s2p3_ink_L2.png",
+      "bytes": 150064,
+      "sha256": "71e814dc4c82eb66c3641010cf48f54cfe581bf7a322087830c01359d329b8fc",
+      "gitBlobSha1": "f2522800e229a7164e8abaf5a5c224e6f6e9b83d"
+    },
+    {
+      "local": "peaks/s2p4_ink_L2.png",
+      "upstream": "peaks/s2p4_ink_L2.png",
+      "bytes": 115592,
+      "sha256": "5454d375c52054f825557104571dfc6cfbb88aea4a31648f7e51f01da9a683d2",
+      "gitBlobSha1": "34ef0aef4ec095499ea376bb6e4f13b183d33d1b"
+    },
+    {
+      "local": "peaks/s2p5_ink_L2.png",
+      "upstream": "peaks/s2p5_ink_L2.png",
+      "bytes": 137275,
+      "sha256": "6eda87bee801b1f189bf442f60dcd447ff7a9f62d6d677120ba057ee71f8426b",
+      "gitBlobSha1": "11bf7f6d37c7c62538824d3842d332ccf02367b5"
+    },
+    {
+      "local": "peaks/s2p6_ink_L2.png",
+      "upstream": "peaks/s2p6_ink_L2.png",
+      "bytes": 139324,
+      "sha256": "92e1098bfd388d60b6fbfd9f9539278c0f47721c552cbe67a9ff59df3526de38",
+      "gitBlobSha1": "2fe5c5225fa5494938126e2579e307eb26774ab0"
+    },
+    {
+      "local": "peaks/s2p7_ink_L2.png",
+      "upstream": "peaks/s2p7_ink_L2.png",
+      "bytes": 102190,
+      "sha256": "fdc56c0661ce0e5b904c967491b82fd18071fed43e782081eec2b4aa1a458548",
+      "gitBlobSha1": "2d5e98cb5d99a28fd2dba7d250dd1f051a31d108"
+    }
+  ]
+}

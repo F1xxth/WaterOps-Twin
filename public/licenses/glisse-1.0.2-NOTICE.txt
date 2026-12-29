@@ -1,0 +1,7 @@
+Glisse 1.0.2
+By Kelvin Zhang
+Upstream: https://github.com/0kzh/glisse
+Official npm package: https://www.npmjs.com/package/glisse
+License: MIT. The original license from the installed package is included in glisse-1.0.2-MIT.txt.
+
+WaterOps Twin uses the official Glisse React package through Glass and Button. The browser creates the original Glisse rim and backdrop refraction filter. The water plant's live canvas is composited normally by the browser; it is not copied into a separate Glass-owned scene. Layout, colors, controls and plant-specific content are WaterOps Twin integrations. No global agent skill or external CDN is installed/needed at runtime.

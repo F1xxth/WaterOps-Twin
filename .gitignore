@@ -1,0 +1,25 @@
+# Dependencies and build/test output
+node_modules/
+dist/
+output/
+coverage/
+.vite/
+# Private material and local config
+history/
+.obsidian/
+.env
+.env.*
+!.env.example
+*.blend
+*.blend[0-9]
+*.dwg
+*.dxf
+*.docx
+*.zip
+*.webm
+*.mp4
+*.wav
+*.mp3
+*.log
+.DS_Store
+Thumbs.db

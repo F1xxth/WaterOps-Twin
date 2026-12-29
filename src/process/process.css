@@ -1,0 +1,76 @@
+
+/* Process presentation is a schematic layer above real geometry, not simulated pipe models. */
+.process-world-annotations{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;contain:layout style paint}
+.process-world-annotations[hidden],.process-anchor[hidden],.process-anchor-meter[hidden]{display:none!important}
+.process-anchor{--accent:#76bcb8;position:absolute;top:0;left:0;width:150px;min-height:48px;padding:7px 9px 6px 11px;border-radius:9px;border:1px solid #ffffffd9;border-left:3px solid var(--accent);background:rgba(249,252,250,.93);box-shadow:0 4px 13px #142d3140;color:#23453e;line-height:1.2;white-space:normal;will-change:transform}
+.process-anchor[data-level="warning"]{--accent:#d49443;background:#fffbf0ee;border-color:#f4e0b9}
+.process-anchor[data-level="active"]{--accent:#64b6c9}.process-anchor[data-level="quiet"]{--accent:#91aeb4;background:rgba(247,250,249,.82)}
+.process-anchor-title{display:block;font-size:10px;font-weight:700;line-height:1.25;color:#294d43}
+.process-anchor[data-level="warning"] .process-anchor-title{color:#794f23}
+.process-anchor-value{display:block;font-size:14px;font-weight:700;letter-spacing:.01em;font-variant-numeric:tabular-nums;margin:3px 0 1px;white-space:nowrap}
+.process-anchor-value:empty{display:none}.process-anchor-hint{display:block;font-size:9px;color:#5b746e;line-height:1.2}
+.process-anchor-meter{display:block;width:100%;height:3px;border-radius:3px;background:#dce4df;margin-top:5px;overflow:hidden}
+.process-anchor-meter>span{display:block;height:100%;border-radius:3px;background:var(--accent);transition:width .28s ease-out}
+.process-cue{position:absolute;z-index:4;left:22px;top:132px;width:min(322px,30vw);color:#26483f;padding:12px 13px 10px;background:linear-gradient(135deg,rgba(252,254,251,.96),rgba(243,248,245,.87));border:1px solid #fff9;border-radius:15px;box-shadow:0 6px 26px #203c3232;pointer-events:auto}
+.process-cue.cue-event{border-top:2px solid #80bfc5;box-shadow:0 6px 26px #203c3232,0 0 0 1px #fdfcf5a9}
+.process-cue.cue-warning{border-top-color:#d8a04c}
+.process-cue.cue-collapsed{width:auto;min-width:155px;padding:8px 11px}
+.process-cue-top{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.process-kicker{font-size:10px;font-weight:650;letter-spacing:.09em;color:#59786a;white-space:nowrap}
+.process-kicker i{display:inline-block;width:7px;height:7px;margin-right:5px;border-radius:50%;background:#84bcb6;box-shadow:0 0 0 3px #64a69d1c}
+.cue-warning .process-kicker i{background:#d6a04d;box-shadow:0 0 0 3px #d6a04d22}
+.process-toggle{font-size:11px;font-weight:600;padding:4px 8px;border-radius:8px;background:#e0e9e290;color:#365b4e;white-space:nowrap}
+.process-toggle:hover{background:#fff}
+.process-cue-title{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:6px 0}
+.process-cue-title h3{font:600 clamp(16px,1.32vw,21px)/1.25 "STKaiti","KaiTi","Microsoft YaHei",sans-serif;margin:0;letter-spacing:.02em;color:#1f4038;animation:process-reveal .42s ease-out both}
+.process-cue-title>span{font-size:10px;padding:4px 6px;background:#d5e5dfb9;border-radius:7px;color:#406e60;white-space:nowrap}
+.cue-warning .process-cue-title>span{background:#f4e5c5;color:#805a28}
+.process-summary{font-size:12px;font-weight:650;color:#315249;line-height:1.45;font-variant-numeric:tabular-nums}
+.process-detail{font-size:11px;line-height:1.55;color:#576f67;margin:5px 0 8px}
+.process-legend{display:flex;align-items:center;gap:9px 11px;flex-wrap:wrap;font-size:10px;line-height:1.1;color:#48675c}
+.process-legend>span{display:flex;align-items:center;gap:4px}
+.process-legend i,.tour-flow-key i{display:inline-block;vertical-align:middle;width:12px;height:3px;border-radius:3px;margin-right:2px}
+.legend-water{background:#63babc}.legend-air,.legend-return{background:#8fa6d0}.legend-alert,.legend-cod{background:#d8a04c}.legend-rain{background:#84cce8}.legend-meter{background:#80b3b7}.legend-sludge{background:#c4976b}.legend-chemical{background:#bd9fcc}
+.process-cue-actions{display:flex;align-items:center;gap:4px;flex-wrap:wrap;margin-top:7px}
+.process-cue-actions:empty{display:none}
+.process-cue-actions button{padding:5px 8px;border-radius:7px;font-size:11px;line-height:1.25;background:#e5efe9;border:1px solid #c6dcd2;color:#285a4d;white-space:nowrap}
+.process-cue-actions button>b{font-size:12px;line-height:1}.process-cue-actions button:hover{background:#fbfefa}
+.process-cue-actions .process-cancel{background:#f5edd8;border-color:#d9c5a2;color:#705632}
+.process-foot{font-size:9px;color:#6b8275;margin-top:6px}
+.atlas:has(.panel-left) .process-cue,.atlas:has(.cut-banner) .process-cue{display:none}
+.tour-process-guide{margin-top:8px;border-top:1px solid #f8f5e548;padding-top:8px;display:flex;flex-direction:column;gap:5px;pointer-events:none}
+.tour-process-line{display:flex;align-items:center;gap:7px;color:#f8f1d6;font-size:12px}
+.tour-process-line>i{width:20px;height:2px;border-radius:3px;background:#95dedb;box-shadow:0 0 5px #7fdbd773;flex-shrink:0}
+.tour-flow-toggle{font-size:10px;color:#f8f5e2;background:#ffffff30;border:1px solid #ffffff59;padding:3px 6px;border-radius:5px;pointer-events:auto}
+.tour-process-guide>span{font-size:11px;line-height:1.4;color:#f5f3e9}
+.tour-process-guide>button{font-size:11px;border:1px solid #f8f4e5a6;border-radius:7px;padding:6px 10px;color:#fbf8ef;background:#2e4d3e96;align-self:flex-start;pointer-events:auto}
+.tour-process-guide>button:hover{background:#466f57b6}
+.tour-flow-key{display:flex;align-items:center;gap:5px;flex-wrap:wrap;color:#f0f3e2!important}
+.atlas .cut-banner .cut-process-note{margin:5px 0 0;font-size:11px;line-height:1.42;color:#466557;border-top:1px solid #a9c2b271;padding-top:5px}
+@keyframes process-reveal{from{transform:translateY(4px);opacity:.25}to{transform:none;opacity:1}}
+@media(max-width:1100px){.process-cue{width:275px}.process-cue-title h3{font-size:17px}}
+@media(max-width:900px){.process-cue{left:12px;top:112px;width:260px;padding:9px 10px}.process-detail{font-size:10px}.process-cue-title h3{font-size:16px}}
+@media(max-width:620px){
+ .process-cue{top:104px;left:8px;width:min(230px,calc(100% - 16px));padding:8px 9px;border-radius:11px}
+ .atlas.has-simulation .process-cue,.atlas.has-panel .process-cue{display:none}
+ .process-cue-title{margin:5px 0}.process-cue-title h3{font-size:15px}.process-summary{font-size:11px;line-height:1.3}.process-detail{font-size:10px;margin:5px 0}
+ .process-cue-actions button{font-size:10px;padding:5px 6px}.process-legend{font-size:9px;gap:6px}
+ .process-anchor{width:108px;min-height:42px;font-size:9px;padding:5px 5px 4px 7px;border-radius:7px}
+ .process-anchor-title{font-size:9px}.process-anchor-value{font-size:11px}.process-anchor-hint{font-size:8px}
+ .tour-process-guide{margin-top:5px;padding-top:6px;gap:4px}.tour-process-guide>span{display:none}.tour-process-guide>button{padding:5px 7px;font-size:10px}.tour-process-line{font-size:11px}
+ .atlas .tour-caption p{font-size:11px;line-height:1.47}.atlas .tour-caption h2{font-size:24px;margin:7px 0 4px}
+}
+@media(max-height:510px){.process-cue{top:89px}.process-detail,.process-foot{display:none}.tour-process-guide>span,.tour-flow-key{display:none}.tour-process-guide{gap:3px;margin-top:4px;padding-top:4px}}
+@media(prefers-reduced-motion:reduce){.process-cue-title h3{animation:none}.process-anchor-meter>span{transition:none}}
+
+/* Short cinematic event title only during local approach/reveal, then the scene is uncluttered. */
+.process-event-title{position:absolute;z-index:4;top:118px;left:50%;transform:translateX(-50%);min-width:290px;max-width:min(430px,44vw);padding:12px 23px 10px;display:flex;flex-direction:column;align-items:center;gap:4px;background:linear-gradient(180deg,#fcfff6ed,#f5fbf5ca);border:1px solid #fff9;border-radius:14px;box-shadow:0 8px 30px #182a2b36;color:#244b3e;pointer-events:none;animation:event-caption .45s ease-out both}
+.process-event-title>small{font-size:10px;letter-spacing:.18em;color:#6b7e71}
+.process-event-title>strong{font:600 clamp(20px,2vw,31px)/1.2 "STKaiti","KaiTi","Microsoft YaHei",sans-serif;letter-spacing:.06em}
+.process-event-title>span{font-size:11px;font-weight:600;text-align:center;font-variant-numeric:tabular-nums}
+.process-event-title>button{font-size:10px;color:#5c776e;pointer-events:auto;padding:4px 9px;border-radius:7px;background:#ffffff80}
+@keyframes event-caption{from{opacity:0;translate:0 -7px}to{opacity:1;translate:0 0}}
+@media(max-width:900px){.process-event-title{top:102px;min-width:0;max-width:290px;padding:8px 14px}}
+@media(max-width:620px){.process-event-title{display:none}}
+@media(prefers-reduced-motion:reduce){.process-event-title{animation:none}}
+

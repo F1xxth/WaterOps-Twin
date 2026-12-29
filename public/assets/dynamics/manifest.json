@@ -1,0 +1,924 @@
+{
+  "version": 1,
+  "units": "m",
+  "axis": "Y-up",
+  "sourceSHA256": "d99950fb8a7799fd3951dcdafbdfe956750d1efd82d844120b719b373a7009b2",
+  "surface": {
+    "url": "surfaces.glb",
+    "bytes": 32156,
+    "areas": [
+      {
+        "id": "05A_racetrack_liquid",
+        "assetId": "05A",
+        "node": "surface-05A_racetrack_liquid",
+        "min": [
+          80.0,
+          2.25,
+          -107.0
+        ],
+        "max": [
+          151.0,
+          2.25,
+          -91.0
+        ],
+        "center": [
+          115.5,
+          2.25,
+          -99.0
+        ],
+        "sourceObject": "05A_racetrack_liquid"
+      },
+      {
+        "id": "05B_racetrack_liquid",
+        "assetId": "05B",
+        "node": "surface-05B_racetrack_liquid",
+        "min": [
+          80.0,
+          2.25,
+          -130.0
+        ],
+        "max": [
+          151.0,
+          2.25,
+          -114.0
+        ],
+        "center": [
+          115.5,
+          2.25,
+          -122.0
+        ],
+        "sourceObject": "05B_racetrack_liquid"
+      },
+      {
+        "id": "06A",
+        "assetId": "06A",
+        "node": "surface-06A",
+        "min": [
+          157.0,
+          1.95,
+          -113.0
+        ],
+        "max": [
+          181.0,
+          1.95,
+          -89.0
+        ],
+        "center": [
+          169.0,
+          1.95,
+          -101.0
+        ],
+        "sourceObject": "06A_water"
+      },
+      {
+        "id": "06B",
+        "assetId": "06B",
+        "node": "surface-06B",
+        "min": [
+          157.0,
+          1.95,
+          -84.0
+        ],
+        "max": [
+          181.0,
+          1.95,
+          -60.0
+        ],
+        "center": [
+          169.0,
+          1.95,
+          -72.0
+        ],
+        "sourceObject": "06B_water"
+      },
+      {
+        "id": "FM01A",
+        "assetId": "07",
+        "node": "surface-FM01A",
+        "min": [
+          152.25,
+          1.5,
+          -45.0
+        ],
+        "max": [
+          154.0,
+          1.5,
+          -43.0
+        ],
+        "center": [
+          153.125,
+          1.5,
+          -44.0
+        ],
+        "sourceObject": "P0_FM01A_water"
+      },
+      {
+        "id": "FL01A",
+        "assetId": "07",
+        "node": "surface-FL01A",
+        "min": [
+          154.2,
+          1.47,
+          -46.0
+        ],
+        "max": [
+          156.2,
+          1.47,
+          -42.0
+        ],
+        "center": [
+          155.2,
+          1.47,
+          -44.0
+        ],
+        "sourceObject": "P0_FL01A_water"
+      },
+      {
+        "id": "FL02A",
+        "assetId": "07",
+        "node": "surface-FL02A",
+        "min": [
+          156.39999,
+          1.47,
+          -46.0
+        ],
+        "max": [
+          158.39999,
+          1.47,
+          -42.0
+        ],
+        "center": [
+          157.39999,
+          1.47,
+          -44.0
+        ],
+        "sourceObject": "P0_FL02A_water"
+      },
+      {
+        "id": "FL03A",
+        "assetId": "07",
+        "node": "surface-FL03A",
+        "min": [
+          158.60001,
+          1.47,
+          -46.0
+        ],
+        "max": [
+          160.60001,
+          1.47,
+          -42.0
+        ],
+        "center": [
+          159.60001,
+          1.47,
+          -44.0
+        ],
+        "sourceObject": "P0_FL03A_water"
+      },
+      {
+        "id": "FM01B",
+        "assetId": "07",
+        "node": "surface-FM01B",
+        "min": [
+          152.25,
+          1.5,
+          -49.7
+        ],
+        "max": [
+          154.0,
+          1.5,
+          -47.7
+        ],
+        "center": [
+          153.125,
+          1.5,
+          -48.7
+        ],
+        "sourceObject": "P0_FM01B_water"
+      },
+      {
+        "id": "FL01B",
+        "assetId": "07",
+        "node": "surface-FL01B",
+        "min": [
+          154.2,
+          1.47,
+          -50.7
+        ],
+        "max": [
+          156.2,
+          1.47,
+          -46.7
+        ],
+        "center": [
+          155.2,
+          1.47,
+          -48.7
+        ],
+        "sourceObject": "P0_FL01B_water"
+      },
+      {
+        "id": "FL02B",
+        "assetId": "07",
+        "node": "surface-FL02B",
+        "min": [
+          156.39999,
+          1.47,
+          -50.7
+        ],
+        "max": [
+          158.39999,
+          1.47,
+          -46.7
+        ],
+        "center": [
+          157.39999,
+          1.47,
+          -48.7
+        ],
+        "sourceObject": "P0_FL02B_water"
+      },
+      {
+        "id": "FL03B",
+        "assetId": "07",
+        "node": "surface-FL03B",
+        "min": [
+          158.60001,
+          1.47,
+          -50.7
+        ],
+        "max": [
+          160.60001,
+          1.47,
+          -46.7
+        ],
+        "center": [
+          159.60001,
+          1.47,
+          -48.7
+        ],
+        "sourceObject": "P0_FL03B_water"
+      },
+      {
+        "id": "F1",
+        "assetId": "09",
+        "node": "surface-F1",
+        "min": [
+          168.0,
+          0.95,
+          -32.0
+        ],
+        "max": [
+          173.0,
+          0.95,
+          -26.0
+        ],
+        "center": [
+          170.5,
+          0.95,
+          -29.0
+        ],
+        "sourceObject": "P0_F1_water"
+      },
+      {
+        "id": "F2",
+        "assetId": "09",
+        "node": "surface-F2",
+        "min": [
+          173.25,
+          0.95,
+          -32.0
+        ],
+        "max": [
+          178.25,
+          0.95,
+          -26.0
+        ],
+        "center": [
+          175.75,
+          0.95,
+          -29.0
+        ],
+        "sourceObject": "P0_F2_water"
+      },
+      {
+        "id": "F3",
+        "assetId": "09",
+        "node": "surface-F3",
+        "min": [
+          178.5,
+          0.95,
+          -32.0
+        ],
+        "max": [
+          183.5,
+          0.95,
+          -26.0
+        ],
+        "center": [
+          181.0,
+          0.95,
+          -29.0
+        ],
+        "sourceObject": "P0_F3_water"
+      },
+      {
+        "id": "F4",
+        "assetId": "09",
+        "node": "surface-F4",
+        "min": [
+          183.75,
+          0.95,
+          -32.0
+        ],
+        "max": [
+          188.75,
+          0.95,
+          -26.0
+        ],
+        "center": [
+          186.25,
+          0.95,
+          -29.0
+        ],
+        "sourceObject": "P0_F4_water"
+      },
+      {
+        "id": "UV1_design",
+        "assetId": "10",
+        "node": "surface-UV1_design",
+        "min": [
+          150.0,
+          -0.55,
+          -19.2
+        ],
+        "max": [
+          157.0,
+          -0.55,
+          -18.0
+        ],
+        "center": [
+          153.5,
+          -0.55,
+          -18.6
+        ],
+        "sourceObject": "P0_UV1_design_water"
+      },
+      {
+        "id": "UV2_design",
+        "assetId": "10",
+        "node": "surface-UV2_design",
+        "min": [
+          150.0,
+          -0.55,
+          -20.7
+        ],
+        "max": [
+          157.0,
+          -0.55,
+          -19.5
+        ],
+        "center": [
+          153.5,
+          -0.55,
+          -20.1
+        ],
+        "sourceObject": "P0_UV2_design_water"
+      }
+    ]
+  },
+  "aeration": [
+    {
+      "assetId": "05A",
+      "centerY": -99,
+      "firstX": 90.45,
+      "lastX": 140.55,
+      "columns": 72,
+      "offsets": [
+        -5.84,
+        -5.54,
+        -5.0,
+        -4.46,
+        -4.16,
+        4.16,
+        4.46,
+        5.0,
+        5.54,
+        5.84
+      ],
+      "bedY": -2.46,
+      "surfaceY": 2.25,
+      "count": 720
+    },
+    {
+      "assetId": "05B",
+      "centerY": -122,
+      "firstX": 90.45,
+      "lastX": 140.55,
+      "columns": 72,
+      "offsets": [
+        -5.84,
+        -5.54,
+        -5.0,
+        -4.46,
+        -4.16,
+        4.16,
+        4.46,
+        5.0,
+        5.54,
+        5.84
+      ],
+      "bedY": -2.46,
+      "surfaceY": 2.25,
+      "count": 720
+    }
+  ],
+  "cutaways": [
+    {
+      "id": "oxidation",
+      "title": "氧化沟 A · 水下曝气与推流",
+      "description": "移除水面观察720个微孔曝气盘与2台潜水推流器；盘数量来自设计，布置/转速为示意。",
+      "camera": {
+        "position": [
+          127,
+          92,
+          -70
+        ],
+        "target": [
+          115.5,
+          -0.4,
+          -99
+        ],
+        "fov": 35
+      },
+      "transparentSection": false,
+      "url": "cut-oxidation.glb",
+      "assetIds": [
+        "05A"
+      ],
+      "rotors": [
+        {
+          "id": "PR01A",
+          "assetId": "05A",
+          "componentId": "PR01A",
+          "pivot": [
+            103.28841,
+            -1.0,
+            -95.66341
+          ],
+          "axis": [
+            0.70711,
+            0.0,
+            -0.70711
+          ],
+          "displayRadiansPerSecond": 0.92,
+          "node": "rotor-PR01A",
+          "sourcePartCount": 5
+        },
+        {
+          "id": "PR01B",
+          "assetId": "05A",
+          "componentId": "PR01B",
+          "pivot": [
+            129.1384,
+            -1.0,
+            -105.66341
+          ],
+          "axis": [
+            0.70711,
+            0.0,
+            -0.70711
+          ],
+          "displayRadiansPerSecond": 0.92,
+          "node": "rotor-PR01B",
+          "sourcePartCount": 5
+        }
+      ],
+      "triangles": 51524,
+      "bytes": 1983088,
+      "drawPrimitives": 11,
+      "sourceObjects": 161
+    },
+    {
+      "id": "oxidation-b",
+      "title": "氧化沟 B · 水下曝气与推流",
+      "description": "B列：720个微孔曝气盘与另2台潜水推流器。",
+      "camera": {
+        "position": [
+          127,
+          92,
+          -93
+        ],
+        "target": [
+          115.5,
+          -0.4,
+          -122
+        ],
+        "fov": 35
+      },
+      "transparentSection": false,
+      "url": "cut-oxidation-b.glb",
+      "assetIds": [
+        "05B"
+      ],
+      "rotors": [
+        {
+          "id": "PR01C",
+          "assetId": "05B",
+          "componentId": "PR01C",
+          "pivot": [
+            103.28841,
+            -1.0,
+            -118.66341
+          ],
+          "axis": [
+            0.70711,
+            0.0,
+            -0.70711
+          ],
+          "displayRadiansPerSecond": 0.92,
+          "node": "rotor-PR01C",
+          "sourcePartCount": 5
+        },
+        {
+          "id": "PR01D",
+          "assetId": "05B",
+          "componentId": "PR01D",
+          "pivot": [
+            129.1384,
+            -1.0,
+            -128.66341
+          ],
+          "axis": [
+            0.70711,
+            0.0,
+            -0.70711
+          ],
+          "displayRadiansPerSecond": 0.92,
+          "node": "rotor-PR01D",
+          "sourcePartCount": 5
+        }
+      ],
+      "triangles": 51524,
+      "bytes": 1983484,
+      "drawPrimitives": 11,
+      "sourceObjects": 161
+    },
+    {
+      "id": "clarifier",
+      "title": "二沉池 A · 刮泥机",
+      "description": "水面隐藏；固定工作桥及中心机壳不转，水下刮泥轴/臂沿中心旋转。",
+      "camera": {
+        "position": [
+          187,
+          29,
+          -81
+        ],
+        "target": [
+          169,
+          0.6,
+          -101
+        ],
+        "fov": 43
+      },
+      "transparentSection": false,
+      "url": "cut-clarifier.glb",
+      "assetIds": [
+        "06A"
+      ],
+      "rotors": [
+        {
+          "id": "CL01A_ScraperArms",
+          "assetId": "06A",
+          "componentId": "CL01A",
+          "pivot": [
+            169.0,
+            -1.12,
+            -101.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.075,
+          "node": "rotor-CL01A_ScraperArms",
+          "sourcePartCount": 21
+        }
+      ],
+      "triangles": 16802,
+      "bytes": 510964,
+      "drawPrimitives": 11,
+      "sourceObjects": 212
+    },
+    {
+      "id": "clarifier-b",
+      "title": "二沉池 B · 刮泥机",
+      "description": "B列：固定工作桥不旋转，水下刮泥臂为独立旋转组。",
+      "camera": {
+        "position": [
+          187,
+          29,
+          -52
+        ],
+        "target": [
+          169,
+          0.6,
+          -72
+        ],
+        "fov": 43
+      },
+      "transparentSection": false,
+      "url": "cut-clarifier-b.glb",
+      "assetIds": [
+        "06B"
+      ],
+      "rotors": [
+        {
+          "id": "CL01B_ScraperArms",
+          "assetId": "06B",
+          "componentId": "CL01B",
+          "pivot": [
+            169.0,
+            -1.12,
+            -72.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.075,
+          "node": "rotor-CL01B_ScraperArms",
+          "sourcePartCount": 21
+        }
+      ],
+      "triangles": 16802,
+      "bytes": 510860,
+      "drawPrimitives": 11,
+      "sourceObjects": 212
+    },
+    {
+      "id": "mixing",
+      "title": "快速混合与絮凝 · 8根搅拌轴",
+      "description": "两列快速混合与絮凝室，顶置驱动固定、液面移除后观察旋转轴与叶片。",
+      "camera": {
+        "position": [
+          163,
+          22,
+          -38
+        ],
+        "target": [
+          156.4,
+          0.2,
+          -46.3
+        ],
+        "fov": 34
+      },
+      "transparentSection": true,
+      "url": "cut-mixing.glb",
+      "assetIds": [
+        "07"
+      ],
+      "rotors": [
+        {
+          "id": "FL01A_Submerged",
+          "assetId": "07",
+          "componentId": "FL01A",
+          "pivot": [
+            155.2,
+            -2.0,
+            -44.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.42,
+          "node": "rotor-FL01A_Submerged",
+          "sourcePartCount": 4
+        },
+        {
+          "id": "FL01B_Submerged",
+          "assetId": "07",
+          "componentId": "FL01B",
+          "pivot": [
+            155.2,
+            -2.0,
+            -48.7
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.42,
+          "node": "rotor-FL01B_Submerged",
+          "sourcePartCount": 4
+        },
+        {
+          "id": "FL02A_Submerged",
+          "assetId": "07",
+          "componentId": "FL02A",
+          "pivot": [
+            157.39999,
+            -2.0,
+            -44.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.42,
+          "node": "rotor-FL02A_Submerged",
+          "sourcePartCount": 4
+        },
+        {
+          "id": "FL02B_Submerged",
+          "assetId": "07",
+          "componentId": "FL02B",
+          "pivot": [
+            157.39999,
+            -2.0,
+            -48.7
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.42,
+          "node": "rotor-FL02B_Submerged",
+          "sourcePartCount": 4
+        },
+        {
+          "id": "FL03A_Submerged",
+          "assetId": "07",
+          "componentId": "FL03A",
+          "pivot": [
+            159.60001,
+            -2.0,
+            -44.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.42,
+          "node": "rotor-FL03A_Submerged",
+          "sourcePartCount": 4
+        },
+        {
+          "id": "FL03B_Submerged",
+          "assetId": "07",
+          "componentId": "FL03B",
+          "pivot": [
+            159.60001,
+            -2.0,
+            -48.7
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 0.42,
+          "node": "rotor-FL03B_Submerged",
+          "sourcePartCount": 4
+        },
+        {
+          "id": "FM01A_Submerged",
+          "assetId": "07",
+          "componentId": "FM01A",
+          "pivot": [
+            153.125,
+            1.03,
+            -44.0
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 2.45,
+          "node": "rotor-FM01A_Submerged",
+          "sourcePartCount": 4
+        },
+        {
+          "id": "FM01B_Submerged",
+          "assetId": "07",
+          "componentId": "FM01B",
+          "pivot": [
+            153.125,
+            1.03,
+            -48.7
+          ],
+          "axis": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "displayRadiansPerSecond": 2.45,
+          "node": "rotor-FM01B_Submerged",
+          "sourcePartCount": 4
+        }
+      ],
+      "triangles": 4832,
+      "bytes": 181264,
+      "drawPrimitives": 13,
+      "sourceObjects": 136
+    },
+    {
+      "id": "uv",
+      "title": "UV消毒渠 · 浸没灯管",
+      "description": "真实模型96根灯管，12组模块；水面移除，不展示紫外辐射或消毒效能。",
+      "camera": {
+        "position": [
+          162,
+          13,
+          -11
+        ],
+        "target": [
+          153.5,
+          -0.2,
+          -19.4
+        ],
+        "fov": 38
+      },
+      "transparentSection": true,
+      "url": "cut-uv.glb",
+      "assetIds": [
+        "10"
+      ],
+      "rotors": [],
+      "triangles": 7000,
+      "bytes": 247584,
+      "drawPrimitives": 8,
+      "sourceObjects": 202
+    },
+    {
+      "id": "interior-sludge",
+      "title": "污泥脱水机房 · 真实设备剖视",
+      "description": "原独立机房模型：脱水压滤、调理罐、进料与滤液泵等。屋顶与前壁不显示便于观察。",
+      "camera": {
+        "position": [
+          53,
+          24,
+          -8
+        ],
+        "target": [
+          33,
+          1.25,
+          -28.8
+        ],
+        "fov": 42
+      },
+      "transparentSection": false,
+      "url": "cut-interior-sludge.glb",
+      "assetIds": [
+        "11"
+      ],
+      "rotors": [],
+      "triangles": 28088,
+      "bytes": 1049152,
+      "drawPrimitives": 11,
+      "sourceObjects": 891
+    },
+    {
+      "id": "interior-pumps",
+      "title": "调节泵组 · 真实设备剖视",
+      "description": "原独立泵房模型：离心泵、进出水管组与机房结构，保持静态机械结构。",
+      "camera": {
+        "position": [
+          43,
+          15,
+          -78
+        ],
+        "target": [
+          37,
+          1.1,
+          -87
+        ],
+        "fov": 37
+      },
+      "transparentSection": false,
+      "url": "cut-interior-pumps.glb",
+      "assetIds": [
+        "22"
+      ],
+      "rotors": [],
+      "triangles": 15440,
+      "bytes": 534892,
+      "drawPrimitives": 10,
+      "sourceObjects": 311
+    }
+  ],
+  "notes": [
+    "Animation speed/ripple/bubble counts are visualization only; not computed RPM/CFD/aeration flux.",
+    "Main stage four GLBs are unchanged. Cutaway optional layers are isolated and may hide top and water for clarity.",
+    "Rotating parts originate entirely from actual source models; bridges, stationary casings and guides are excluded from rotor groups."
+  ]
+}
